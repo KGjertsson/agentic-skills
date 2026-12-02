@@ -31,5 +31,5 @@ New-Item -ItemType Junction -Path "$HOME\.claude\skills\<name>" -Target "C:\User
 
 | Skill | What it does | Per-repo config |
 |---|---|---|
-| `ship` | Ships an agreed change: implement, PR, independent review, merge | `.claude/skill-config/ship.md` |
+| `land` | Lands an agreed change: implement, PR, independent review, merge | `.claude/skill-config/land.md` |
 | `immutable-java` | Immutability rules for Java, plus a checker for what ArchUnit can't see | `.claude/skill-config/immutable-java.md` and `.json` |
