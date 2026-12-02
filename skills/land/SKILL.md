@@ -1,9 +1,9 @@
 ---
-name: ship
-description: Ship a change the user has already agreed on. You build it and open a PR (a separate implementer sub-agent does, only if the user asks for one), an independent reviewer sub-agent reviews it, and the PR is merged once CI passes. Do not use while the change is still being discussed or designed.
+name: land
+description: Land a change the user has already agreed on. You build it and open a PR (a separate implementer sub-agent does, only if the user asks for one), an independent reviewer sub-agent reviews it, and the PR is merged once CI passes. Do not use while the change is still being discussed or designed.
 ---
 
-# Ship an agreed change
+# Land an agreed change
 
 You run this workflow and, by default, are the implementer: you write the code and a sub-agent writes the review. Only if the user asks for a separate agent to implement the change does a sub-agent write the code too, and you orchestrate.
 
@@ -11,7 +11,7 @@ The sub-agents are plain subagents, not agent-team teammates: each one reports o
 
 ## Repository config
 
-Everything specific to this repository is in `.claude/skill-config/ship.md`, at the repo root. Read it first. Its sections are named below as "the config's *Section*". If the file is missing, tell the user and ask what the checks and the after-merge steps are. Don't guess them. A section the config leaves out means there is nothing extra to do at that step.
+Everything specific to this repository is in `.claude/skill-config/land.md`, at the repo root. Read it first. Its sections are named below as "the config's *Section*". If the file is missing, tell the user and ask what the checks and the after-merge steps are. Don't guess them. A section the config leaves out means there is nothing extra to do at that step.
 
 Sub-agents don't load this skill or read the config unless told to, so every brief names the config's path.
 
